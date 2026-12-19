@@ -19,7 +19,7 @@ Win 指的是键盘上的 Windows 徽标键，左下角 Ctrl 和 Alt 之间，�
 :::
 
 ::: {.callout-warning title="Stata 版本要求"}
-请检查确认你已经成功安装 Stata。
+Stata 17 是最低要求。
 :::
 
 ::: {.callout-tip title="跳跃提示"}

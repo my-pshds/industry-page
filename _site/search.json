@@ -4,14 +4,14 @@
     "href": "posts/jupyter-stata/index.html",
     "title": "Jupyter + Stata 配置方法",
     "section": "",
-    "text": "Win 指的是键盘上的 Windows 徽标键，左下角 Ctrl 和 Alt 之间，四个方片。\n\n\n\n\n\n\n注记本经验不包含安装 Stata\n\n\n\n请检查确认你已经成功安装 Stata。\n\n\n\n\n\n\n\n\n警告Stata 版本要求\n\n\n\n请检查确认你已经成功安装 Stata。\n\n\n\n\n\n\n\n\n提示跳跃提示\n\n\n\n如果你已经安装了主流 Python 环境管理器（例如 Anaconda / Miniconda / Mambaforge / Miniforge / Micromamba），请跳过 小节 2.1 ，直接从 小节 2.2 开始。\n如果你已经安装了 Jupyter 软件包，请跳过 小节 2.2 ，直接从 小节 2.3 开始。\n以下章节可能多次涉及到类似这样的「跳过」，不再说明，请视自身情况灵活跳跃。\n\n\n\n\n\n\n\n\n重要请检查自身操作系统\n\n\n\n再次强调，本经验对 64 位版 Windows 10 适用。\nWindows 其他版本的用户可遵照操作，遇见问题再另外解决。\n其他操作系统的用户可参照操作，并参考 小节 5 列出的网址。"
+    "text": "Win 指的是键盘上的 Windows 徽标键，左下角 Ctrl 和 Alt 之间，四个方片。\n\n\n\n\n\n\n注记本经验不包含安装 Stata\n\n\n\n请检查确认你已经成功安装 Stata。\n\n\n\n\n\n\n\n\n警告Stata 版本要求\n\n\n\nStata 17 是最低要求。\n\n\n\n\n\n\n\n\n提示跳跃提示\n\n\n\n如果你已经安装了主流 Python 环境管理器（例如 Anaconda / Miniconda / Mambaforge / Miniforge / Micromamba），请跳过 小节 2.1 ，直接从 小节 2.2 开始。\n如果你已经安装了 Jupyter 软件包，请跳过 小节 2.2 ，直接从 小节 2.3 开始。\n以下章节可能多次涉及到类似这样的「跳过」，不再说明，请视自身情况灵活跳跃。\n\n\n\n\n\n\n\n\n重要请检查自身操作系统\n\n\n\n再次强调，本经验对 64 位版 Windows 10 适用。\nWindows 其他版本的用户可遵照操作，遇见问题再另外解决。\n其他操作系统的用户可参照操作，并参考 小节 5 列出的网址。"
   },
   {
     "objectID": "posts/jupyter-stata/index.html#前言",
     "href": "posts/jupyter-stata/index.html#前言",
     "title": "Jupyter + Stata 配置方法",
     "section": "",
-    "text": "Win 指的是键盘上的 Windows 徽标键，左下角 Ctrl 和 Alt 之间，四个方片。\n\n\n\n\n\n\n注记本经验不包含安装 Stata\n\n\n\n请检查确认你已经成功安装 Stata。\n\n\n\n\n\n\n\n\n警告Stata 版本要求\n\n\n\n请检查确认你已经成功安装 Stata。\n\n\n\n\n\n\n\n\n提示跳跃提示\n\n\n\n如果你已经安装了主流 Python 环境管理器（例如 Anaconda / Miniconda / Mambaforge / Miniforge / Micromamba），请跳过 小节 2.1 ，直接从 小节 2.2 开始。\n如果你已经安装了 Jupyter 软件包，请跳过 小节 2.2 ，直接从 小节 2.3 开始。\n以下章节可能多次涉及到类似这样的「跳过」，不再说明，请视自身情况灵活跳跃。\n\n\n\n\n\n\n\n\n重要请检查自身操作系统\n\n\n\n再次强调，本经验对 64 位版 Windows 10 适用。\nWindows 其他版本的用户可遵照操作，遇见问题再另外解决。\n其他操作系统的用户可参照操作，并参考 小节 5 列出的网址。"
+    "text": "Win 指的是键盘上的 Windows 徽标键，左下角 Ctrl 和 Alt 之间，四个方片。\n\n\n\n\n\n\n注记本经验不包含安装 Stata\n\n\n\n请检查确认你已经成功安装 Stata。\n\n\n\n\n\n\n\n\n警告Stata 版本要求\n\n\n\nStata 17 是最低要求。\n\n\n\n\n\n\n\n\n提示跳跃提示\n\n\n\n如果你已经安装了主流 Python 环境管理器（例如 Anaconda / Miniconda / Mambaforge / Miniforge / Micromamba），请跳过 小节 2.1 ，直接从 小节 2.2 开始。\n如果你已经安装了 Jupyter 软件包，请跳过 小节 2.2 ，直接从 小节 2.3 开始。\n以下章节可能多次涉及到类似这样的「跳过」，不再说明，请视自身情况灵活跳跃。\n\n\n\n\n\n\n\n\n重要请检查自身操作系统\n\n\n\n再次强调，本经验对 64 位版 Windows 10 适用。\nWindows 其他版本的用户可遵照操作，遇见问题再另外解决。\n其他操作系统的用户可参照操作，并参考 小节 5 列出的网址。"
   },
   {
     "objectID": "posts/jupyter-stata/index.html#sec-jupyterenv",
